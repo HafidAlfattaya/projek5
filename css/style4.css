@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(90deg, #111, #1a1a1a);
+    text-align: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #3df0c9;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(100, 200, 255, 0.4);
+}
+
+.tagline {
+    font-size: 1rem;
+    color: #aaa;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1a1a1a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0.8rem 0;
+    margin: 0;
+}
+
+.navbar li {
+    margin: 0 1.5rem;
+}
+
+.navbar a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #3df0c9;
+}
+
+/* LAYOUT UTAMA */
+.main-container {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.sidebar {
+    flex: 1;
+    background: #1b1b1b;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(100, 200, 255, 0.2);
+}
+
+.sidebar h3 {
+    color: #3df0c9;
+}
+
+.sidebar a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: #3df0c9;
+}
+
+.content {
+    flex: 3;
+    background: #1b1b1b;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(100, 200, 255, 0.5);
+}
+
+/* PRODUK */
+.catalog {
+    padding: 3rem 2rem;
+    text-align: center;
+    background: #111;
+}
+
+.catalog h2 {
+    color: #3df0c9;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.catalog-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.product-card {
+    background: #3df0c9;
+    border-radius: 12px;
+    padding: 1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 0 10px rgba(100, 200, 255, 0.4);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(100, 200, 255, 0.6);
+}
+
+.product-img img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.product-card h3 {
+    color: #fff;
+    margin: 0.8rem 0;
+    font-size: 1.1rem;
+}
+
+.desc {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.price {
+    color: #3df0c9;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+button {
+    background: none;
+    border: 1px solid #3df0c9;
+    color: #3df0c9;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover
